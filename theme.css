@@ -1,0 +1,29 @@
+:root {
+  --primary-color: #ffffff;
+
+  --secondary-color: #f1f5f9;
+
+  --bg-color: #f8fafc;
+
+  --border-color: #f1f5f9;
+
+  --tags-color: #f1f5f9;
+
+  --container-color: #eff6ff80;
+
+  --font-family: "Inter", sans-serif;
+
+  --font-family2: "Menlo", "Consolas", "Monaco", monospace;
+
+  --font-style: "Menlo";
+
+  --font-color-1: #0f172b;
+
+  --font-color-2: #45556c;
+
+  --font-color-3: #314158;
+
+  --font-color-p: #62748e;
+
+  --light-font-color: #90a1b9;
+}
