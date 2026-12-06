@@ -984,8 +984,7 @@ body {
   .background-color {
     width: 100%;
     max-width: 100%;
-    margin: 20px 0 10px 45px;
-    /* margin: 20px; */
+    margin: 20px auto 10px;
   }
   .container-head {
     display: flex;
