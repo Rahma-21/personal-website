@@ -61,8 +61,8 @@ body {
   padding: 15px 0;
 }
 .about-me {
-  width: 529;
-  height: 59;
+  /* width: 529px;
+  height: 59px; */
   font-weight: 400;
   line-height: 29.25px;
   letter-spacing: -0.44px;
@@ -71,7 +71,6 @@ body {
 }
 .buttons {
   display: flex;
-  justify-content: center;
   align-items: center;
   gap: 15px;
   padding-bottom: 25px;
@@ -121,17 +120,17 @@ body {
   border-radius: 40px;
   padding: 9px;
 }
-.development-snapshot {
-  max-width: 820px;
-  margin: 0 auto;
-  padding-bottom: 32px;
-}
 .development {
   display: flex;
   justify-content: center;
   flex-direction: column;
   padding-bottom: 29px;
   position: relative;
+}
+.development-snapshot {
+  max-width: 820px;
+  margin: 0 auto;
+  padding-bottom: 32px;
 }
 .h2-development {
   font-size: 36px;
@@ -169,13 +168,14 @@ body {
 .tags-journey {
   grid-area: tags;
 }
+.dev-num {
+  display: flex;
+  /* flex-wrap: wrap; */
+}
 .dev-num ul {
   display: flex;
   justify-content: space-between;
   gap: 25px;
-}
-.dev-num {
-  display: flex;
 }
 .dev-num li {
   width: 100%;
@@ -277,7 +277,7 @@ body {
 }
 .tags-journey ul {
   display: flex;
-  /* flex-wrap: wrap; */
+  flex-wrap: wrap;
   justify-content: flex-start;
   align-items: center;
   gap: 10px;
@@ -869,6 +869,9 @@ body {
   text-align: center;
   color: var(--font-color-p);
 }
+.border-let {
+  max-width: 100%;
+}
 .ul-let {
   display: flex;
   justify-content: center;
@@ -978,25 +981,121 @@ body {
 }
 
 @media (max-width: 375px) {
+  .background-color {
+    width: 100%;
+    max-width: 100%;
+    margin: 20px 0 10px 45px;
+    /* margin: 20px; */
+  }
   .container-head {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    gap: 60px;
-    padding-bottom: 70px;
-    margin-left: 55px;
+    gap: 24px;
+    margin-left: 0;
+    width: 100%;
+    padding-bottom: 24px;
+  }
+  .img-border {
+    width: 161px;
+    height: 161px;
+  }
+  .name {
+    font-size: 30px;
+  }
+  .major {
+    font-size: 18px;
+    line-height: 32px;
+    color: var(--font-color-2);
+    padding: 0 0 10px 0;
   }
   .text-head {
     display: flex;
-    /* flex-direction: column; */
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+  }
+  .about-me {
+    text-align: center;
   }
   .buttons {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    /* gap: 15px;
-  padding-bottom: 25px; */
+  }
+  .icons-inner-top {
+    display: flex;
+    justify-content: center;
+  }
+  .development {
+    display: flex;
+  }
+
+  .development-inner {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    grid-template-areas:
+      "num"
+      "journey"
+      "blockcode"
+      "tags";
+  }
+  .h2-development {
+    font-size: 26px;
+    margin-bottom: 0;
+  }
+  .projects h2 {
+    font-size: 28px;
+    margin-bottom: 0;
+  }
+  .h2-experience {
+    font-size: 28px;
+  }
+  .h2-skils {
+    font-size: 28px;
+  }
+  .h2-education {
+    font-size: 28px;
+  }
+  .h2-let {
+    font-size: 28px;
+  }
+  .status-badge {
+    position: static;
+    align-self: flex-start;
+    margin-top: 8px;
+    width: fit-content;
+  }
+  .dev-num ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ex-txt {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .skills-inner {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    grid-template-areas:
+      "frontend"
+      "styling"
+      "tools"
+      "ai"
+      "skils-p";
+  }
+  .side-ed {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  .ul-let {
+    display: flex;
+    flex-direction: column;
   }
 }
